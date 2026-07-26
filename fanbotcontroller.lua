@@ -1,4 +1,4 @@
-
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Bucknbilly/scripts/refs/heads/main/Banana.lua"))()
 local CONFIG = {
     main = "UnspecifiedMann"
 }
